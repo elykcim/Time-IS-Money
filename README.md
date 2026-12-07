@@ -4,7 +4,7 @@
 
 An innitiative for creating the world's first self valued asset.
 
-[Claim](https://linktr.ee/tokenmobiles) [Demo](https://tokenmobiles.live/) [Discord](https://discord.gg/GmMKXrmUq) [X](https://x.com/tokenmobiles)
+[Claim](https://github.com/elykcim/Time-IS-Money/blob/main/claim/how-to-claim.md) [Demo](https://tokenmobiles.live/) [Discord](https://discord.gg/GmMKXrmUq) [X](https://x.com/tokenmobiles)
 
 ---
 
