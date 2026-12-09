@@ -18,9 +18,9 @@ An innitiative for creating the world's first self valued asset.
 
 Currently, every asset in the world, is valued by either sentiment or market conditions while being manipulated by billionaires, politicians and jeet traders staring at charts all day.
 
-Imagine an asset that determines exactly where it will peak, when it will crash and how many times it would reach all time high in value for investors to know exactly when to invest, how long to hold and when to sell with very minimal risk. Using an algorithm that automatically values said asset by it's unique attributes, in conjuntion with what I call the AVC (Automation/Valuation/Currency).
+Imagine an asset that determines exactly where it will peak, when it will crash and how many times it would reach all time high in value for investors to know exactly when to invest, how long to hold and when to sell with very minimal risk. Using an algorithm that automatically values said asset with it's unique metadata, in conjuntion with what I call the AVC (Automation/Valuation/Currency).
 
-Such asset would be SELF VALUED, unreliant on external appreciation and validation.
+Such asset would be SELF VALUED, market condition proof and unreliant on external appreciation.
 
 -
 -
@@ -103,7 +103,7 @@ So a Tokenmobile would increase by ₿0.00001 or ₿0.00003 every 60 seconds.
 
 Here is a [LIVE DEMO](https://tokenmobiles.live/)
 
-In the image above, you are looking at the program that consists of 2 RACKS of 2 Tokenmobiles being valued by AVC. (official program to have 100 RACKS)
+In the image above, you are looking at the program that consists of 1 RACK of Tokenmobiles-1. (official program to have 100 RACKS of all 100 Tokenmobiles started together and running simultaneously.)
 
 1. Is the smart contract address/location of the asset being valued.
 
@@ -121,7 +121,7 @@ In the image above, you are looking at the program that consists of 2 RACKS of 2
 7. Is the AVC/Value of the Tokenmobile which will increase in either ₿0.00001 or ₿0.00003 increments everytime the countup ticks 60 seconds. The value resets to ₿0.00000 when a new cycle starts. (Note that at the end of the final cycle, the value must stop and stay at its maximum valuation.
 
 
-The official program ready for START DAY must have 100 RACKS of each of the 100 Tokenmobile smart contracts all started together and running/ticking on AVC simultaneously until each one ends it's valuation journey. Tokenmobiles-100 will be the first to end after just 60 days at maximum valuation of ₿0.86400 and Tokenmobiles-43 the last to end after over 200 years at maximum valuation of ₿338.93753
+The official program ready for START DAY must have 100 RACKS of each of the 100 Tokenmobiles smart contracts all started together and running/ticking on AVC simultaneously until each one ends it's valuation journey. Tokenmobiles-100 will be the first to end after just 60 days at maximum valuation of ₿0.86400 and Tokenmobiles-43 the last to end after over 200 years at maximum valuation of ₿338.93753
 
 
 The program reqiures a backend server-side infrastruture, frontend interface to display real time second by second updates with no delay and a hosting solution capable of ensuring 99.99% uptime for over 200 years.
@@ -133,7 +133,7 @@ The program reqiures a backend server-side infrastruture, frontend interface to 
 
 ## THE CODE
 
-It is expected that each volunteer codes their version of the program from complete scratch using their choice of tools, preferred design, their own server, hosting solution and the fundamentals provided to them. The Demo can be used as a template but please don't copy the Demo's and other versions's code line for line.
+It is expected that each volunteer codes their version/iteration of the program from complete scratch using their choice of tools, preferred design, their own server, hosting solution and the fundamentals provided to them. The Demo can be used as a template but please don't copy the Demo's and other versions's code line for line.
 
 
 The reason for this, is to avoid duplicate versions with possibly the same bugs in code. There must be different code of the same program. This sustaining the longevity and security of the program.
@@ -145,9 +145,9 @@ The reason for this, is to avoid duplicate versions with possibly the same bugs 
 
 ## THE ENVIRONMENT
 
-The Time IS Money initiative will be active on GitHub and [Discord](https://discord.gg/GmMKXrmUq) where volunteers can come together to discuss and update on their process of attempting to build the program. 
+The Time IS Money initiative will be active on GitHub and [Discord](https://discord.gg/kASVdaC8D) where volunteers can come together to discuss and update on their process of attempting to build the program. 
 
-Once volunteers actively build and share test runs of the program, they will recieve the START DAY date to officially run the program live and a package of the asset the program values. (10 years 1st cycle's worth of Tokenmobiles)
+Once volunteers actively build and share test runs of the program, they will recieve the START DAY date to officially launch the program live and a package of the asset the program values. (10 years 1st cycle's worth of Tokenmobiles)
 
 -
 -
@@ -156,4 +156,5 @@ Once volunteers actively build and share test runs of the program, they will rec
 
 ## THE ACCOMPLISHMENT
 
-If more than 100 versions of the program goes live on START DAY whether public or private, The asset and program would instantly have locked in significance and importance in the assets class. Compared to stocks, metals, crypto, ETFs etc, it would be the only self valued asset in the world.
+If more than 100 versions of the program goes live on START DAY whether public or private, The asset and program would instantly have locked in significance and importance in a NEW asset class, the SVAs (Self-Valued Assets).
+Compared to stocks, metals, crypto, cash etc, it would be the only self valued asset in the world.
