@@ -29,11 +29,11 @@ Such asset would be SELF VALUED, unreliant on external appreciation and validati
 
 ## THE OBJECTIVE
 
-Volunteers are needed to create more versions/iterations of a program (At least 100 versions are needed for a secure and sustainable launch on START DAY).
+Volunteers are needed to create more versions/iterations of the AVC (At least 100 versions are needed for a secure and sustainable launch on START DAY).
 
-Then from START DAY, the program must run/tick without interruption for over 200 years and CAN NEVER BE STOPPED.
+Then from START DAY, the AVC must run/tick without interruption for over 200 years and CAN NEVER BE STOPPED.
 
-The program must be like WORLD TIME itself, multiple versions running on various servers, various devices, All following the same pattern/algorithm.
+The AVC must be like WORLD TIME itself, multiple versions running on various servers, various devices, All following the same pattern/algorithm.
 
 
 Before volunteers begin building their version of the program with their choice of tools, they'll need the fundamentals and key details of the asset and AVC algorithm.
