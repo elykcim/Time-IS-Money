@@ -55,7 +55,7 @@ Each smart contract has 1 unique Tokenmobile with a supply ranging from 200 to 5
 
 There are 999,999 Tokenmobiles all together.
 
-Each unique Tokenmobile has attributes/metadata which is essential for the AVC algorithm.
+Each Tokenmobile has a predefined set of attributes/metadata that determines it's self value.
 
 The metadata is secured on arweave and backed up on ipfs.
 
